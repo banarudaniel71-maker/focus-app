@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- HEADER -->
+    <header class="header">
+      <h1>Focus App</h1>
+      <p class="subtitle">Timer + Task-uri + Progres</p>
+    </header>
+
+    <!-- MAIN GRID -->
+    <main class="grid">
+
+      <!-- CARD: TIMER -->
+      <section class="card">
+        <h2>⏱️ Focus Timer</h2>
+
+        <div class="timer">
+          <div id="modeText" class="mode">Mod: Focus</div>
+          <div id="timeText" class="time">25:00</div>
+
+          <div class="barWrap">
+            <div id="bar" class="bar"></div>
+          </div>
+
+          <div class="btnRow">
+            <button id="startBtn">Start</button>
+            <button id="pauseBtn" class="ghost">Pauză</button>
+            <button id="resetBtn" class="ghost">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARD: TASKS -->
+      <section class="card">
+        <h2>✅ Task-uri</h2>
+
+        <div class="tasks">
+          <div class="taskInput">
+            <input id="taskInput" type="text" placeholder="Scrie un task..." />
+            <button id="addTaskBtn">Adaugă</button>
+          </div>
+
+          <ul id="taskList" class="taskList"></ul>
+        </div>
+      </section>
+
+      <!-- CARD: STATS -->
+      <section class="card">
+        <h2>📊 Statistici</h2>
+
+        <div class="stats">
+          <div class="statBox">
+            <div class="statNum" id="focusToday">0</div>
+            <div class="statLabel">minute focus azi</div>
+          </div>
+
+          <div class="statBox">
+            <div class="statNum" id="tasksDone">0</div>
+            <div class="statLabel">task-uri terminate</div>
+          </div>
+
+          <div class="statBox">
+            <div class="statNum" id="streak">0</div>
+            <div class="statLabel">streak (zile)</div>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
